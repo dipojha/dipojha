@@ -1,7 +1,20 @@
-# Hello, This is Dip Ojha
+# Dip Ojha
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dipojha.com.np-FF4088?style=flat-square&logo=google-chrome)](https://dipojha.com.np)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dipojha)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat-square&logo=gmail)](mailto:dipojha03@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=dipojha&color=brightgreen)
+CEO and co-founder of [Yukta Applications](https://www.yukta.app), a software company in Biratnagar, Nepal. I set the direction, and I still design and write the frontend.
 
+### Live products
+
+- **[Yedu](https://www.yedu.app)**: school and college management. Admissions, attendance, exams, fees and accounts in one record. [How I designed it](https://dipojha.com.np/work/yedu)
+- **[Yafe](https://www.yafe.app)**: café and restaurant management. Billing, kitchen, tables, stock and VAT, with a counter that keeps working offline. [How I designed it](https://dipojha.com.np/work/yafe)
+
+The code for both is private.
+
+### What I work with
+
+- **Design:** user experience, design systems, Tailwind CSS
+- **Build:** React, Next.js, TypeScript
+- **Connect:** NestJS, Node.js, PostgreSQL, system design
+
+### Find me
+
+[dipojha.com.np](https://dipojha.com.np) · [CV](https://dipojha.com.np/cv) · [Writing](https://dipojha.com.np/writing) · [LinkedIn](https://www.linkedin.com/in/dipojha) · [dipojha@yukta.app](mailto:dipojha@yukta.app)
